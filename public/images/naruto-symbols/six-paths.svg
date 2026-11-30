@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sixPathsGrad" x1="10" y1="10" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="55%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <!-- Rinnegan inner ripples (no outer closed frame border) -->
+  <path d="M14 23C18.5 14.5 25.5 10.5 32 10.5C38.5 10.5 45.5 14.5 50 23" stroke="#A855F7" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M14 41C18.5 49.5 25.5 53.5 32 53.5C38.5 53.5 45.5 49.5 50 41" stroke="#F97316" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M21 26C23.5 21 27.5 18.5 32 18.5C36.5 18.5 40.5 21 43 26" stroke="#C084FC" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M21 38C23.5 43 27.5 45.5 32 45.5C36.5 45.5 40.5 43 43 38" stroke="#FB923C" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Six Paths Magatama Tomoe arranged around center -->
+  <circle cx="32" cy="14" r="3" fill="#E9D5FF"/>
+  <circle cx="47.6" cy="23" r="3" fill="#FDBA74"/>
+  <circle cx="47.6" cy="41" r="3" fill="#F97316"/>
+  <circle cx="32" cy="50" r="3" fill="#FB923C"/>
+  <circle cx="16.4" cy="41" r="3" fill="#C084FC"/>
+  <circle cx="16.4" cy="23" r="3" fill="#A855F7"/>
+  <!-- Center Six Paths Crest Core -->
+  <path d="M32 23.5L36.8 29.5L40.5 32L36.8 34.5L32 40.5L27.2 34.5L23.5 32L27.2 29.5L32 23.5Z" fill="url(#sixPathsGrad)" stroke="#F3E8FF" stroke-width="1.4" stroke-linejoin="round"/>
+  <circle cx="32" cy="32" r="2.6" fill="#FFFFFF"/>
+</svg>

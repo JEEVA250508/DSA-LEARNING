@@ -1,0 +1,6 @@
+{
+  "name": "DSA Mastery",
+  "description": "Interactive black-and-red Data Structures and Algorithms learning platform featuring 2D and 3D visualizations, Python/Java/C++ coding playgrounds, English and Tamil instruction, four learning levels, and mandatory lesson-end quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
